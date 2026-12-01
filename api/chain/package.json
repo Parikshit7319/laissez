@@ -12,11 +12,11 @@
   "dependencies": {
     "@onchain-id/solidity": "2.2.1",
     "@tokenysolutions/t-rex": "4.1.6",
-    "solc": "0.8.24",
-    "viem": "^2.21.0"
+    "solc": "0.8.39",
+    "viem": "^2.58.8"
   },
   "devDependencies": {
-    "hardhat": "^2.22.0",
+    "hardhat": "^2.30.0",
     "pg": "^8.23.1"
   }
 }
